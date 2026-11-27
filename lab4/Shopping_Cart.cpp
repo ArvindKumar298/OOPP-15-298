@@ -31,6 +31,19 @@ double calculateTotal(const vector<Item>& cart) {
     return total;
 }
 
+
+Item findMostExpensiveItem(const vector<Item>& cart) {
+    Item expensive = cart[0];
+
+    for (auto item : cart) {
+        if (item.price > expensive.price) {
+            expensive = item;
+        }
+    }
+
+    return expensive;
+}
+
 int main() {
     cout << "Shopping Cart Management System";
     return 0;
