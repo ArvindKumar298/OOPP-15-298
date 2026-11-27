@@ -19,6 +19,18 @@ void displayCart(const vector<Item>& cart) {
              << item.price << endl;
     }
 }
+
+
+double calculateTotal(const vector<Item>& cart) {
+    double total = 0;
+
+    for (auto item : cart) {
+        total += item.quantity * item.price;
+    }
+
+    return total;
+}
+
 int main() {
     cout << "Shopping Cart Management System";
     return 0;
